@@ -3,6 +3,8 @@ import a1
 import time
 import math
 
+import utils.transport
+import utils.session
 # The list of expected functions in a student submission.
 EXPECTED_FNS = ['hours_difference',
                 'to_float_hours',
